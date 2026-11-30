@@ -1039,7 +1039,7 @@ em {
     gap: 50px;
   }
 }
-@media (max-width: 650px) {
+@media (max-width: 700px) {
   .section {
     width: min(100% - 32px, 1380px);
   }
@@ -1136,10 +1136,34 @@ em {
     min-height: 330px;
   }
   .flow-canvas {
-    transform: scale(0.78);
+    gap: clamp(4px, 2vw, 12px);
+    padding: 0 12px;
+  }
+  .flow-node {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 14px 6px;
+    font-size: clamp(8px, 1.7vw, 12px);
+  }
+  .flow-node small {
+    font-size: clamp(7px, 1.3vw, 9px);
+  }
+  .flow-connector {
+    flex: 0 1 clamp(8px, 4vw, 30px);
+    min-width: 4px;
+    width: auto;
   }
   .carousel-btn {
-    display: none;
+    display: grid;
+    place-items: center;
+    top: clamp(150px, 25vw, 175px);
+    transform: translateY(-50%);
+  }
+  .prev {
+    left: 12px;
+  }
+  .next {
+    right: 12px;
   }
   .about-visual {
     height: 360px;
@@ -1157,11 +1181,5 @@ em {
   .footer-bottom {
     flex-direction: column;
     gap: 7px;
-  }
-}
-
-@media (max-width: 600px) {
-  .delet {
-    display: none !important;;
   }
 }
