@@ -758,37 +758,37 @@ em {
   background: #63b8f7;
 }
 
-.hiring {
-  padding: 120px 0;
-}
-.hiring-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  margin-top: 60px;
+.delivery-path {
+  margin-top: 52px;
+  padding-top: 32px;
   border-top: 1px solid var(--line);
+}
+.delivery-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-top: 20px;
   border-bottom: 1px solid var(--line);
 }
-.hiring-grid article {
-  padding: 28px 20px;
-  min-height: 190px;
+.delivery-steps li {
+  list-style: none;
+  padding: 18px 16px;
   border-right: 1px solid var(--line);
 }
-.hiring-grid article:last-child {
-  border: 0;
+.delivery-steps li:last-child {
+  border-right: 0;
 }
-.hiring-grid span {
+.delivery-steps span {
   font-size: 10px;
   color: #67bbfa;
   letter-spacing: 2px;
 }
-.hiring-grid h3 {
-  font-size: 16px;
-  margin-top: 38px;
+.delivery-steps h3 {
+  font-size: 15px;
+  margin: 18px 0 7px;
 }
-.hiring-grid p {
+.delivery-steps p {
   color: #6f7984;
   font-size: 12px;
-  margin-top: 9px;
 }
 
 .about {
@@ -985,6 +985,9 @@ em {
 }
 
 @media (max-width: 1050px) {
+  .about-visual {
+    display: none;
+  }
   .nav-links {
     display: none;
   }
@@ -1027,12 +1030,6 @@ em {
   }
   .flow-caption {
     padding: 10px 20px 25px;
-  }
-  .hiring-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-  .hiring-grid article:nth-child(2n) {
-    border-right: 0;
   }
   .about {
     grid-template-columns: 1fr;
@@ -1111,7 +1108,6 @@ em {
   .process-intro,
   .solutions,
   .projects,
-  .hiring,
   .about {
     padding: 80px 0;
   }
@@ -1120,17 +1116,58 @@ em {
   .about-copy h2 {
     font-size: 40px;
   }
-  .steps,
-  .solution-grid,
-  .hiring-grid {
+  .steps {
     grid-template-columns: 1fr;
   }
-  .hiring-grid article {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
+  .solution-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .solution-grid {
     gap: 10px;
+    margin-top: 32px;
+  }
+  .solution-card {
+    min-height: 250px;
+    padding: 18px;
+  }
+  .solution-card h3 {
+    margin-top: 32px;
+    font-size: 15px;
+  }
+  .solution-card p {
+    font-size: 11px;
+  }
+  .solution-card a {
+    position: static;
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 11px;
+  }
+  .delivery-path {
+    margin-top: 36px;
+    padding-top: 24px;
+  }
+  .delivery-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 16px;
+  }
+  .delivery-steps li {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .delivery-steps li:nth-child(2n) {
+    border-right: 0;
+  }
+  .delivery-steps li:last-child {
+    border: 0;
+  }
+  .delivery-steps h3 {
+    margin-top: 12px;
+    font-size: 14px;
+  }
+  .delivery-steps p {
+    font-size: 11px;
+    line-height: 1.5;
   }
   .flow-screen {
     min-height: 330px;
